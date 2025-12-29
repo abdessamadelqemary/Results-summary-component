@@ -1,0 +1,226 @@
+/* Reset وخصائص أساسية */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* تنسيق الجسم */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+/* البطاقة الرئيسية */
+.result-card {
+    display: flex;
+    max-width: 650px;
+    width: 100%;
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* الجانب الأيسر (النتيجة) */
+.result-side {
+    flex: 1;
+    background: linear-gradient(to bottom, #6743ff, #312cea);
+    color: white;
+    text-align: center;
+    padding: 40px 50px;
+    border-radius: 25px;
+}
+
+.result-title {
+    font-size: 18px;
+    color: #c8c7ff;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* الدائرة البيضاوية للنتيجة */
+.score-circle {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, #4c22cc, #4734f0);
+    margin: 0 auto 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-score {
+    font-size: 56px;
+    font-weight: bold;
+}
+
+.total-score {
+    font-size: 16px;
+    color: #c8c7ff;
+}
+
+.result-grade {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 20px 0 10px;
+}
+
+.result-description {
+    color: #c8c7ff;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* الجانب الأيمن (التفاصيل) */
+.summary-side {
+    flex: 1;
+    padding: 40px 30px;
+}
+
+.summary-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #303b5a;
+    margin-bottom: 25px;
+}
+
+/* تنسيق كل فئة */
+.category {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.category-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.category-icon {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.category-name {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.category-score {
+    font-weight: bold;
+    color: #303b5a;
+    font-size: 16px;
+}
+
+.category-total {
+    color: #999;
+    font-weight: normal;
+}
+
+/* ألوان الفئات المختلفة */
+.reaction {
+    background-color: #fff6f5;
+}
+
+.reaction .category-name {
+    color: #ff5757;
+}
+
+.reaction .category-icon {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="%23ff5757" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>');
+}
+
+.memory {
+    background-color: #fffbf2;
+}
+
+.memory .category-name {
+    color: #ffb01f;
+}
+
+.memory .category-icon {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="%23ffb01f" d="M17 3H7c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H7V5h10v14zM12 8c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2z"/></svg>');
+}
+
+.verbal {
+    background-color: #f2fbfa;
+}
+
+.verbal .category-name {
+    color: #00bd91;
+}
+
+.verbal .category-icon {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="%2300bd91" d="M20 2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h4v2c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2h4c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H4V4h16v12z"/></svg>');
+}
+
+.visual {
+    background-color: #f3f3fd;
+}
+
+.visual .category-name {
+    color: #1125d6;
+}
+
+.visual .category-icon {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="%231125d6" d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>');
+}
+
+/* زر Continue */
+.continue-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: #303b5a;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.continue-btn:hover {
+    background-color: #4c37f0;
+}
+
+/* تصميم متجاوب للشاشات الصغيرة */
+@media (max-width: 650px) {
+    .result-card {
+        flex-direction: column;
+    }
+    
+    .result-side {
+        border-radius: 0 0 25px 25px;
+        padding: 30px 20px;
+    }
+    
+    .summary-side {
+        padding: 30px 20px;
+    }
+    
+    .score-circle {
+        width: 140px;
+        height: 140px;
+    }
+    
+    .main-score {
+        font-size: 48px;
+    }
+}
